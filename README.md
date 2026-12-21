@@ -1,7 +1,5 @@
 # Library Management System
 
-Java Swing library management system using 5 design patterns and SOLID principles
-
 A desktop application for running a small library, written in Java with a Swing interface. It applies five design patterns and is organised around the SOLID principles.
 
 ## Project Idea
